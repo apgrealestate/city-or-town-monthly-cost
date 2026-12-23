@@ -1,0 +1,14 @@
+Item,City home,Town home
+Purchase price,,
+Down payment,,
+Annual interest rate (0.05 = 5%),,
+Amortization in years,25,25
+Round-trip km per work day,,
+Work days per month,20,20
+Vehicle cost per km,,
+Property tax per month,,
+Home insurance per month,,
+Condo or HOA fee per month,,
+Mortgage payment,"=IF(B4=0,(B2-B3)/(B5*12),-PMT((1+B4/2)^(1/6)-1,B5*12,B2-B3))","=IF(C4=0,(C2-C3)/(C5*12),-PMT((1+C4/2)^(1/6)-1,C5*12,C2-C3))"
+Commute cost,=B6*B7*B8,=C6*C7*C8
+Monthly total,=SUM(B9:B13),=SUM(C9:C13)
